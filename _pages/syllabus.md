@@ -65,13 +65,13 @@ info:
     <div style="width: 100%; display: table; border-collapse:separate; border-spacing:5px;">
     <div style="width: 100%; display: table-row;">
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="Aflafla1, CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Iterative_development_model.svg"><img width="100%" alt="Iterative development model" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Iterative_development_model.svg/512px-Iterative_development_model.svg.png"></a>
+            <a title="Aflafla1, CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Iterative_development_model.svg"><img width="100%" alt="Iterative development model" src="https://upload.wikimedia.org/wikipedia/commons/3/39/Iterative_development_model.svg"></a>
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="Trashtoy, Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:UML_class_diagram_example.svg"><img width="100%" alt="UML class diagram example" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/UML_class_diagram_example.svg/512px-UML_class_diagram_example.svg.png"></a>
+            <a title="Trashtoy, Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:UML_class_diagram_example.svg"><img width="100%" alt="UML class diagram example" src="https://upload.wikimedia.org/wikipedia/commons/3/34/UML_class_diagram_example.svg"></a>
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="Ayalshi, CC BY-SA 3.0 &lt;https://creativecommons.org/licenses/by-sa/3.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Agile_testing_process_by_ayal_shimoni.png"><img width="100%" alt="Agile testing process by ayal shimoni" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Agile_testing_process_by_ayal_shimoni.png/512px-Agile_testing_process_by_ayal_shimoni.png"></a>
+            <a title="Ayalshi, CC BY-SA 3.0 &lt;https://creativecommons.org/licenses/by-sa/3.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Agile_testing_process_by_ayal_shimoni.png"><img width="100%" alt="Agile testing process by ayal shimoni" src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Agile_testing_process_by_ayal_shimoni.png"></a>
         </div>
     </div>
     </div>
@@ -287,7 +287,7 @@ schedule:
     link: "./files/software-engineering/12-requirements-engineering.pdf"
     readings:
       - rtitle: "Re-Engineering a Reverse Engineering Portal to a Distributed SOA by William M. Mongan"
-        rlink: "https://www.cs.drexel.edu/~spiros/papers/ICPC08.pdf"
+        rlink: "https://web.archive.org/web/20210927023306/https://www.cs.drexel.edu/~spiros/papers/ICPC08.pdf"
   - week: "4"
     date: "0"
     title: "Software Architecture (front end, microservices, backend)"
@@ -299,8 +299,8 @@ schedule:
     readings:
       - rtitle: "On the Use of Radio Frequency Identification for Continuous Biomedical Monitoring by William M. Mongan"
         rlink: "https://dl.acm.org/doi/pdf/10.1145/3054977.3055002?download=true"
-      - rtitle: "Python Flask Database Example"
-        rlink: "https://replit.com/@BillJr99/FlaskDBDemo#main.py"
+      - rtitle: "Python Flask Database Example (link no longer available)"
+        rlink: false
   - week: "4"
     date: "1"
     title: "Standup Meetings"
@@ -484,7 +484,7 @@ schedule:
         rubricpath: "_pages/Assignments/assignment-Standupreflection.md"
     readings:
       - rtitle: "Medical Devices: The Therac-25 by Nancy Levinson"
-        rlink: "https://www.cs.ucf.edu/~dcm/Teaching/COP4600-Fall2010/Literature/Therac25-Leveson.pdf"
+        rlink: "https://web.archive.org/web/20231206080225/https://www.cs.ucf.edu/~dcm/Teaching/COP4600-Fall2010/Literature/Therac25-Leveson.pdf"
       - rtitle: "Therac-25 Case Narrative"
         rlink: "https://onlineethics.org/cases/therac-25/therac-25-case-narrative"
       - rtitle: "THERAC-25: History's Worst Software Error by Kyle Hill"
