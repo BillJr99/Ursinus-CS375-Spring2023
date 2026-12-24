@@ -299,7 +299,7 @@ schedule:
     readings:
       - rtitle: "On the Use of Radio Frequency Identification for Continuous Biomedical Monitoring by William M. Mongan"
         rlink: "https://dl.acm.org/doi/pdf/10.1145/3054977.3055002?download=true"
-      - rtitle: "Python Flask Database Example (link no longer available)"
+      - rtitle: "Python Flask Database Example"
         rlink: false
   - week: "4"
     date: "1"
